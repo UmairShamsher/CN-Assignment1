@@ -128,7 +128,7 @@ The provided `web_server.cpp` serves one client at a time (Section 7.10).
 Malformed input (huge requests, broken `%` codes, null bytes, connection
 resets) did **not** crash it — the real weakness is the single-threaded design.
 
-A **Slowloris** attack (`slowloris.ps1`, with a `slowloris.py` version) opens one
+A **Slowloris** attack (`slowloris.ps1`) opens one
 connection, starts an HTTP request and never finishes it, sending one short
 header line every 3 seconds to stay under the server's 5-second read timeout.
 The server stays busy with this single client and cannot serve anyone else, so
@@ -137,6 +137,6 @@ the browser cannot load the page. Stopping the script frees the server at once.
 The threaded web server from Section 10.1.4 (`web_server_threads.cpp`) is **not**
 affected, because each client runs in its own thread.
 
-**Files:** `slowloris.ps1`, `slowloris.py`
+**Files:** `slowloris.ps1`
 **Screenshots:** `bonus_01_attack`, `bonus_02_threaded_resists`
 
