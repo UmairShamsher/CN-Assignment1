@@ -6,8 +6,8 @@ Group members: UMAIR SHAMSHER 251201041 - DS02
 
 | Part | Marks | Content |
 |---   |---|---|
-| 1    | 4 | Run all server/client examples of the lab manual and save screenshots of every output |
-| 2    | 5 | Multi-user chat system (Section 11 of the lab manual) |
+| 1    | 4 | Run all server/client examples of the manual and save screenshots of every output |
+| 2    | 5 | Multi-user chat system (Section 11 of the manual) |
 | 3    | 1 | This public GitHub repository |
 
 ---
